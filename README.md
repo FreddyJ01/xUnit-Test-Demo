@@ -165,6 +165,19 @@ public void Add_TwoPositiveNumbers_ReturnsSum()
 
 Shouldly is an assertion library for .NET that makes test assertions more readable and provides better error messages.
 
+### Installation
+
+**Via CLI (Terminal):**
+```bash
+dotnet add package Shouldly
+```
+
+**Via VS Code:**
+1. Open the Command Palette (Cmd+Shift+P on macOS)
+2. Type "NuGet Package Manager: Add Package"
+3. Search for "Shouldly"
+4. Select and install the package
+
 ### Key Benefits:
 * **Readable Syntax** - Assertions read like natural language
 * **Better Error Messages** - Shows exactly what went wrong with clear, formatted output
